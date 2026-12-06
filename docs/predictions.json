@@ -6,7 +6,7 @@
       "home_flag": "\ud83c\udde8\ud83c\udded",
       "away_flag": "\ud83c\udde8\ud83c\udde6",
       "most_likely_score": "1-0",
-      "home_win_pct": 51.1,
+      "home_win_pct": 51.0,
       "draw_pct": 25.5,
       "away_win_pct": 23.5,
       "lambda_home": 1.557,
@@ -752,7 +752,7 @@
           "team": "Mexico",
           "flag": "\ud83c\uddf2\ud83c\uddfd",
           "prog_pct": 100.0,
-          "mean_pts": 7.71,
+          "mean_pts": 7.7,
           "colour": "green",
           "first_pct": 100.0,
           "second_pct": 0.0,
@@ -763,11 +763,11 @@
           "mean_draws": 0.29,
           "mean_losses": 0.24,
           "r32_pct": 100.0,
-          "r16_pct": 55.5,
-          "qf_pct": 24.3,
-          "sf_pct": 9.8,
-          "final_pct": 3.6,
-          "winner_pct": 1.5
+          "r16_pct": 56.1,
+          "qf_pct": 24.9,
+          "sf_pct": 9.6,
+          "final_pct": 4.1,
+          "winner_pct": 1.6
         },
         {
           "team": "South Africa",
@@ -776,7 +776,7 @@
           "mean_pts": 4.0,
           "colour": "green",
           "first_pct": 0.0,
-          "second_pct": 76.0,
+          "second_pct": 75.8,
           "elim_pct": 0.0,
           "mean_gf": 2.0,
           "mean_ga": 3.0,
@@ -784,31 +784,31 @@
           "mean_draws": 1.0,
           "mean_losses": 1.0,
           "r32_pct": 100.0,
-          "r16_pct": 29.7,
-          "qf_pct": 7.7,
-          "sf_pct": 1.9,
-          "final_pct": 0.6,
+          "r16_pct": 29.6,
+          "qf_pct": 7.5,
+          "sf_pct": 1.8,
+          "final_pct": 0.4,
           "winner_pct": 0.1
         },
         {
           "team": "Czech Republic",
           "flag": "\ud83c\udde8\ud83c\uddff",
-          "prog_pct": 24.0,
+          "prog_pct": 24.2,
           "mean_pts": 2.01,
           "colour": "red",
           "first_pct": 0.0,
-          "second_pct": 24.0,
-          "elim_pct": 76.0,
+          "second_pct": 24.2,
+          "elim_pct": 75.8,
           "mean_gf": 2.85,
           "mean_ga": 4.3,
           "mean_wins": 0.24,
           "mean_draws": 1.29,
           "mean_losses": 1.47,
-          "r32_pct": 24.0,
-          "r16_pct": 9.4,
-          "qf_pct": 2.9,
-          "sf_pct": 0.8,
-          "final_pct": 0.2,
+          "r32_pct": 24.2,
+          "r16_pct": 9.2,
+          "qf_pct": 2.6,
+          "sf_pct": 0.6,
+          "final_pct": 0.1,
           "winner_pct": 0.0
         },
         {
@@ -1556,8 +1556,8 @@
           "prog_pct": 100.0,
           "mean_pts": 4.97,
           "colour": "green",
-          "first_pct": 48.7,
-          "second_pct": 51.3,
+          "first_pct": 48.8,
+          "second_pct": 51.2,
           "elim_pct": 0.0,
           "mean_gf": 7.97,
           "mean_ga": 2.57,
@@ -1565,11 +1565,11 @@
           "mean_draws": 1.25,
           "mean_losses": 0.51,
           "r32_pct": 100.0,
-          "r16_pct": 61.1,
-          "qf_pct": 26.1,
-          "sf_pct": 9.0,
+          "r16_pct": 61.5,
+          "qf_pct": 25.3,
+          "sf_pct": 8.1,
           "final_pct": 2.7,
-          "winner_pct": 0.9
+          "winner_pct": 0.8
         },
         {
           "team": "Bosnia & Herzegovina",
@@ -1578,7 +1578,7 @@
           "mean_pts": 4.0,
           "colour": "green",
           "first_pct": 0.0,
-          "second_pct": 0.4,
+          "second_pct": 0.5,
           "elim_pct": 0.0,
           "mean_gf": 5.0,
           "mean_ga": 6.0,
@@ -1586,11 +1586,11 @@
           "mean_draws": 1.0,
           "mean_losses": 1.0,
           "r32_pct": 100.0,
-          "r16_pct": 26.5,
-          "qf_pct": 6.1,
+          "r16_pct": 26.7,
+          "qf_pct": 6.3,
           "sf_pct": 1.0,
-          "final_pct": 0.3,
-          "winner_pct": 0.1
+          "final_pct": 0.2,
+          "winner_pct": 0.0
         },
         {
           "team": "Switzerland",
@@ -1598,7 +1598,7 @@
           "prog_pct": 100.0,
           "mean_pts": 5.79,
           "colour": "green",
-          "first_pct": 51.3,
+          "first_pct": 51.2,
           "second_pct": 48.3,
           "elim_pct": 0.0,
           "mean_gf": 6.57,
@@ -1607,11 +1607,11 @@
           "mean_draws": 1.25,
           "mean_losses": 0.24,
           "r32_pct": 100.0,
-          "r16_pct": 70.1,
-          "qf_pct": 33.5,
-          "sf_pct": 14.5,
-          "final_pct": 5.8,
-          "winner_pct": 2.2
+          "r16_pct": 69.9,
+          "qf_pct": 33.8,
+          "sf_pct": 14.6,
+          "final_pct": 6.3,
+          "winner_pct": 2.7
         },
         {
           "team": "Qatar",
@@ -1791,7 +1791,7 @@
           "draw_pct": 14.1,
           "away_win_pct": 78.5,
           "lambda_home": 0.666,
-          "lambda_away": 2.574,
+          "lambda_away": 2.573,
           "score_tiles": [
             {
               "score": "0-2",
@@ -2202,7 +2202,7 @@
           "home_flag": "\ud83c\udde8\ud83c\udded",
           "away_flag": "\ud83c\udde8\ud83c\udde6",
           "most_likely_score": "1-0",
-          "home_win_pct": 51.1,
+          "home_win_pct": 51.0,
           "draw_pct": 25.5,
           "away_win_pct": 23.5,
           "lambda_home": 1.557,
@@ -2478,10 +2478,10 @@
           "mean_losses": 0.0,
           "r32_pct": 100.0,
           "r16_pct": 72.6,
-          "qf_pct": 55.4,
+          "qf_pct": 55.2,
           "sf_pct": 34.8,
-          "final_pct": 21.8,
-          "winner_pct": 12.2
+          "final_pct": 21.3,
+          "winner_pct": 11.6
         },
         {
           "team": "Morocco",
@@ -2498,10 +2498,10 @@
           "mean_draws": 1.0,
           "mean_losses": 0.0,
           "r32_pct": 100.0,
-          "r16_pct": 48.2,
-          "qf_pct": 28.6,
-          "sf_pct": 12.6,
-          "final_pct": 5.7,
+          "r16_pct": 47.4,
+          "qf_pct": 28.9,
+          "sf_pct": 13.1,
+          "final_pct": 6.0,
           "winner_pct": 2.5
         },
         {
@@ -3300,14 +3300,14 @@
           "mean_gf": 7.41,
           "mean_ga": 2.18,
           "mean_wins": 2.42,
-          "mean_draws": 0.26,
+          "mean_draws": 0.27,
           "mean_losses": 0.31,
           "r32_pct": 100.0,
-          "r16_pct": 73.5,
-          "qf_pct": 32.0,
-          "sf_pct": 8.9,
-          "final_pct": 3.7,
-          "winner_pct": 1.1
+          "r16_pct": 73.3,
+          "qf_pct": 31.8,
+          "sf_pct": 9.5,
+          "final_pct": 3.8,
+          "winner_pct": 1.2
         },
         {
           "team": "Paraguay",
@@ -3324,11 +3324,11 @@
           "mean_draws": 1.0,
           "mean_losses": 1.0,
           "r32_pct": 100.0,
-          "r16_pct": 27.4,
-          "qf_pct": 8.9,
-          "sf_pct": 3.3,
-          "final_pct": 1.0,
-          "winner_pct": 0.2
+          "r16_pct": 27.6,
+          "qf_pct": 8.5,
+          "sf_pct": 3.2,
+          "final_pct": 1.1,
+          "winner_pct": 0.4
         },
         {
           "team": "Australia",
@@ -3345,17 +3345,17 @@
           "mean_draws": 1.0,
           "mean_losses": 1.0,
           "r32_pct": 100.0,
-          "r16_pct": 49.5,
-          "qf_pct": 13.7,
-          "sf_pct": 5.3,
+          "r16_pct": 49.3,
+          "qf_pct": 13.8,
+          "sf_pct": 5.9,
           "final_pct": 1.6,
-          "winner_pct": 0.4
+          "winner_pct": 0.5
         },
         {
           "team": "Turkey",
           "flag": "\ud83c\uddf9\ud83c\uddf7",
           "prog_pct": 0.0,
-          "mean_pts": 1.2,
+          "mean_pts": 1.21,
           "colour": "red",
           "first_pct": 0.0,
           "second_pct": 0.0,
@@ -3363,7 +3363,7 @@
           "mean_gf": 1.18,
           "mean_ga": 4.41,
           "mean_wins": 0.31,
-          "mean_draws": 0.26,
+          "mean_draws": 0.27,
           "mean_losses": 2.42,
           "r32_pct": 0,
           "r16_pct": 0,
@@ -3883,8 +3883,8 @@
           "home_win_pct": 31.1,
           "draw_pct": 26.3,
           "away_win_pct": 42.6,
-          "lambda_home": 1.167,
-          "lambda_away": 1.411,
+          "lambda_home": 1.166,
+          "lambda_away": 1.412,
           "score_tiles": [
             {
               "score": "1-1",
@@ -4130,11 +4130,11 @@
           "mean_draws": 0.0,
           "mean_losses": 1.0,
           "r32_pct": 100.0,
-          "r16_pct": 72.6,
-          "qf_pct": 37.8,
-          "sf_pct": 22.4,
-          "final_pct": 11.7,
-          "winner_pct": 5.7
+          "r16_pct": 72.4,
+          "qf_pct": 37.6,
+          "sf_pct": 22.1,
+          "final_pct": 11.3,
+          "winner_pct": 5.2
         },
         {
           "team": "Ivory Coast",
@@ -4151,11 +4151,11 @@
           "mean_draws": 0.0,
           "mean_losses": 1.0,
           "r32_pct": 100.0,
-          "r16_pct": 42.8,
-          "qf_pct": 11.6,
-          "sf_pct": 4.0,
+          "r16_pct": 43.1,
+          "qf_pct": 12.1,
+          "sf_pct": 4.1,
           "final_pct": 1.3,
-          "winner_pct": 0.3
+          "winner_pct": 0.4
         },
         {
           "team": "Ecuador",
@@ -4172,11 +4172,11 @@
           "mean_draws": 1.0,
           "mean_losses": 1.0,
           "r32_pct": 100.0,
-          "r16_pct": 44.5,
+          "r16_pct": 43.9,
           "qf_pct": 17.9,
           "sf_pct": 7.6,
-          "final_pct": 3.0,
-          "winner_pct": 1.1
+          "final_pct": 3.1,
+          "winner_pct": 1.2
         },
         {
           "team": "Cura\u00e7ao",
@@ -4977,11 +4977,11 @@
           "mean_draws": 1.0,
           "mean_losses": 0.0,
           "r32_pct": 100.0,
-          "r16_pct": 51.8,
+          "r16_pct": 52.6,
           "qf_pct": 34.0,
-          "sf_pct": 16.0,
-          "final_pct": 7.8,
-          "winner_pct": 3.5
+          "sf_pct": 16.4,
+          "final_pct": 8.0,
+          "winner_pct": 3.6
         },
         {
           "team": "Japan",
@@ -4999,10 +4999,10 @@
           "mean_losses": 0.0,
           "r32_pct": 100.0,
           "r16_pct": 27.4,
-          "qf_pct": 15.0,
-          "sf_pct": 6.1,
-          "final_pct": 2.3,
-          "winner_pct": 0.7
+          "qf_pct": 15.1,
+          "sf_pct": 6.2,
+          "final_pct": 2.5,
+          "winner_pct": 1.0
         },
         {
           "team": "Sweden",
@@ -5019,11 +5019,11 @@
           "mean_draws": 1.0,
           "mean_losses": 1.0,
           "r32_pct": 100.0,
-          "r16_pct": 26.2,
-          "qf_pct": 9.4,
+          "r16_pct": 25.8,
+          "qf_pct": 9.5,
           "sf_pct": 3.9,
-          "final_pct": 1.4,
-          "winner_pct": 0.3
+          "final_pct": 1.2,
+          "winner_pct": 0.4
         },
         {
           "team": "Tunisia",
@@ -5888,11 +5888,11 @@
           "mean_draws": 2.0,
           "mean_losses": 0.0,
           "r32_pct": 100.0,
-          "r16_pct": 70.2,
-          "qf_pct": 47.8,
-          "sf_pct": 21.7,
-          "final_pct": 11.6,
-          "winner_pct": 5.9
+          "r16_pct": 70.1,
+          "qf_pct": 47.5,
+          "sf_pct": 21.2,
+          "final_pct": 10.8,
+          "winner_pct": 5.2
         },
         {
           "team": "Egypt",
@@ -5909,11 +5909,11 @@
           "mean_draws": 2.0,
           "mean_losses": 0.0,
           "r32_pct": 100.0,
-          "r16_pct": 50.5,
-          "qf_pct": 14.7,
-          "sf_pct": 6.0,
-          "final_pct": 1.8,
-          "winner_pct": 0.5
+          "r16_pct": 50.7,
+          "qf_pct": 14.8,
+          "sf_pct": 5.9,
+          "final_pct": 2.0,
+          "winner_pct": 0.6
         },
         {
           "team": "Iran",
@@ -6343,7 +6343,7 @@
           "home_win_pct": 22.6,
           "draw_pct": 26.2,
           "away_win_pct": 51.2,
-          "lambda_home": 0.893,
+          "lambda_home": 0.894,
           "lambda_away": 1.493,
           "score_tiles": [
             {
@@ -6734,11 +6734,11 @@
           "mean_draws": 1.0,
           "mean_losses": 0.0,
           "r32_pct": 100.0,
-          "r16_pct": 80.6,
-          "qf_pct": 52.6,
-          "sf_pct": 37.4,
-          "final_pct": 23.2,
-          "winner_pct": 13.9
+          "r16_pct": 80.2,
+          "qf_pct": 53.2,
+          "sf_pct": 38.0,
+          "final_pct": 23.3,
+          "winner_pct": 14.5
         },
         {
           "team": "Cape Verde",
@@ -6755,11 +6755,11 @@
           "mean_draws": 3.0,
           "mean_losses": 0.0,
           "r32_pct": 100.0,
-          "r16_pct": 13.4,
-          "qf_pct": 4.7,
-          "sf_pct": 1.3,
+          "r16_pct": 13.3,
+          "qf_pct": 4.8,
+          "sf_pct": 1.2,
           "final_pct": 0.2,
-          "winner_pct": 0.1
+          "winner_pct": 0.0
         },
         {
           "team": "Saudi Arabia",
@@ -7530,11 +7530,11 @@
           "mean_draws": 0.0,
           "mean_losses": 0.0,
           "r32_pct": 100.0,
-          "r16_pct": 73.8,
-          "qf_pct": 44.0,
-          "sf_pct": 27.9,
-          "final_pct": 15.7,
-          "winner_pct": 8.2
+          "r16_pct": 74.2,
+          "qf_pct": 44.4,
+          "sf_pct": 28.1,
+          "final_pct": 15.6,
+          "winner_pct": 8.3
         },
         {
           "team": "Norway",
@@ -7551,30 +7551,30 @@
           "mean_draws": 0.0,
           "mean_losses": 1.0,
           "r32_pct": 100.0,
-          "r16_pct": 57.2,
-          "qf_pct": 17.9,
-          "sf_pct": 6.7,
-          "final_pct": 2.3,
+          "r16_pct": 56.9,
+          "qf_pct": 17.7,
+          "sf_pct": 6.9,
+          "final_pct": 2.4,
           "winner_pct": 0.8
         },
         {
           "team": "Senegal",
           "flag": "\ud83c\uddf8\ud83c\uddf3",
-          "prog_pct": 76.0,
+          "prog_pct": 75.8,
           "mean_pts": 3.0,
           "colour": "green",
           "first_pct": 0.0,
           "second_pct": 0.0,
-          "elim_pct": 24.0,
+          "elim_pct": 24.2,
           "mean_gf": 8.0,
           "mean_ga": 6.0,
           "mean_wins": 1.0,
           "mean_draws": 0.0,
           "mean_losses": 2.0,
-          "r32_pct": 76.0,
-          "r16_pct": 25.2,
-          "qf_pct": 12.5,
-          "sf_pct": 3.9,
+          "r32_pct": 75.8,
+          "r16_pct": 25.1,
+          "qf_pct": 12.8,
+          "sf_pct": 3.5,
           "final_pct": 1.4,
           "winner_pct": 0.4
         },
@@ -8431,11 +8431,11 @@
           "mean_draws": 0.0,
           "mean_losses": 0.0,
           "r32_pct": 100.0,
-          "r16_pct": 86.6,
-          "qf_pct": 66.9,
-          "sf_pct": 45.6,
-          "final_pct": 25.9,
-          "winner_pct": 15.5
+          "r16_pct": 86.7,
+          "qf_pct": 66.6,
+          "sf_pct": 44.3,
+          "final_pct": 25.7,
+          "winner_pct": 14.9
         },
         {
           "team": "Algeria",
@@ -8453,10 +8453,10 @@
           "mean_losses": 1.0,
           "r32_pct": 100.0,
           "r16_pct": 34.5,
-          "qf_pct": 11.4,
-          "sf_pct": 3.1,
-          "final_pct": 0.8,
-          "winner_pct": 0.1
+          "qf_pct": 11.3,
+          "sf_pct": 3.0,
+          "final_pct": 0.7,
+          "winner_pct": 0.2
         },
         {
           "team": "Austria",
@@ -8473,10 +8473,10 @@
           "mean_draws": 1.0,
           "mean_losses": 1.0,
           "r32_pct": 100.0,
-          "r16_pct": 19.4,
-          "qf_pct": 6.4,
-          "sf_pct": 2.6,
-          "final_pct": 0.9,
+          "r16_pct": 19.8,
+          "qf_pct": 6.2,
+          "sf_pct": 2.4,
+          "final_pct": 0.8,
           "winner_pct": 0.3
         },
         {
@@ -8786,7 +8786,7 @@
           "home_win_pct": 67.2,
           "draw_pct": 20.7,
           "away_win_pct": 12.1,
-          "lambda_home": 1.922,
+          "lambda_home": 1.923,
           "lambda_away": 0.666,
           "score_tiles": [
             {
@@ -9337,11 +9337,11 @@
           "mean_draws": 2.0,
           "mean_losses": 0.0,
           "r32_pct": 100.0,
-          "r16_pct": 66.0,
-          "qf_pct": 30.0,
-          "sf_pct": 18.8,
-          "final_pct": 9.8,
-          "winner_pct": 5.1
+          "r16_pct": 65.8,
+          "qf_pct": 29.8,
+          "sf_pct": 18.7,
+          "final_pct": 9.9,
+          "winner_pct": 5.0
         },
         {
           "team": "DR Congo",
@@ -9358,10 +9358,10 @@
           "mean_draws": 1.0,
           "mean_losses": 1.0,
           "r32_pct": 100.0,
-          "r16_pct": 21.5,
-          "qf_pct": 7.0,
-          "sf_pct": 2.0,
-          "final_pct": 0.4,
+          "r16_pct": 21.4,
+          "qf_pct": 7.2,
+          "sf_pct": 1.9,
+          "final_pct": 0.5,
           "winner_pct": 0.1
         },
         {
@@ -9379,11 +9379,11 @@
           "mean_draws": 1.0,
           "mean_losses": 0.0,
           "r32_pct": 100.0,
-          "r16_pct": 76.8,
-          "qf_pct": 49.8,
-          "sf_pct": 25.1,
-          "final_pct": 12.2,
-          "winner_pct": 6.1
+          "r16_pct": 77.2,
+          "qf_pct": 50.3,
+          "sf_pct": 26.4,
+          "final_pct": 12.7,
+          "winner_pct": 6.5
         },
         {
           "team": "Uzbekistan",
@@ -10163,11 +10163,11 @@
           "mean_draws": 1.0,
           "mean_losses": 0.0,
           "r32_pct": 100.0,
-          "r16_pct": 78.5,
-          "qf_pct": 50.9,
+          "r16_pct": 78.6,
+          "qf_pct": 50.0,
           "sf_pct": 29.0,
-          "final_pct": 17.0,
-          "winner_pct": 9.4
+          "final_pct": 16.6,
+          "winner_pct": 9.0
         },
         {
           "team": "Croatia",
@@ -10184,11 +10184,11 @@
           "mean_draws": 0.0,
           "mean_losses": 1.0,
           "r32_pct": 100.0,
-          "r16_pct": 34.1,
-          "qf_pct": 11.0,
-          "sf_pct": 5.2,
-          "final_pct": 1.9,
-          "winner_pct": 0.6
+          "r16_pct": 34.2,
+          "qf_pct": 10.8,
+          "sf_pct": 5.3,
+          "final_pct": 2.2,
+          "winner_pct": 0.8
         },
         {
           "team": "Ghana",
@@ -10205,10 +10205,10 @@
           "mean_draws": 1.0,
           "mean_losses": 1.0,
           "r32_pct": 100.0,
-          "r16_pct": 23.2,
+          "r16_pct": 22.8,
           "qf_pct": 7.7,
-          "sf_pct": 1.9,
-          "final_pct": 0.4,
+          "sf_pct": 1.8,
+          "final_pct": 0.3,
           "winner_pct": 0.1
         },
         {
@@ -11896,7 +11896,7 @@
             "most_likely_score": "1-0",
             "home_win_pct": 58.8,
             "draw_pct": 24.1,
-            "away_win_pct": 17.1,
+            "away_win_pct": 17.2,
             "lambda_home": 1.672,
             "lambda_away": 0.775,
             "score_tiles": [
@@ -12143,7 +12143,7 @@
             "home_flag": "\ud83c\udde8\ud83c\udde9",
             "away_flag": "\ud83c\udded\ud83c\uddf7",
             "most_likely_score": "0-1",
-            "home_win_pct": 21.1,
+            "home_win_pct": 21.2,
             "draw_pct": 26.5,
             "away_win_pct": 52.4,
             "lambda_home": 0.83,
@@ -14731,7 +14731,7 @@
               },
               {
                 "score": "0-3",
-                "pct": 2.0,
+                "pct": 2.1,
                 "result": "away"
               },
               {
