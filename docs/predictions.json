@@ -4979,7 +4979,7 @@
           "r32_pct": 100.0,
           "r16_pct": 52.2,
           "qf_pct": 34.8,
-          "sf_pct": 16.9,
+          "sf_pct": 16.8,
           "final_pct": 8.3,
           "winner_pct": 3.7
         },
@@ -11747,7 +11747,7 @@
             "margin_pcts": {
               "h3p": 3.5,
               "h2": 8.0,
-              "h1": 17.8,
+              "h1": 17.9,
               "draw": 26.4,
               "a1": 22.9,
               "a2": 13.2,
@@ -14037,7 +14037,7 @@
             "draw_pct": 24.8,
             "away_win_pct": 46.0,
             "lambda_home": 1.208,
-            "lambda_away": 1.583,
+            "lambda_away": 1.582,
             "score_tiles": [
               {
                 "score": "1-1",
