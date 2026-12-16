@@ -766,8 +766,8 @@
           "r16_pct": 56.1,
           "qf_pct": 24.9,
           "sf_pct": 10.2,
-          "final_pct": 4.0,
-          "winner_pct": 1.7
+          "final_pct": 3.9,
+          "winner_pct": 1.6
         },
         {
           "team": "South Africa",
@@ -1567,8 +1567,8 @@
           "r32_pct": 100.0,
           "r16_pct": 60.7,
           "qf_pct": 25.0,
-          "sf_pct": 8.4,
-          "final_pct": 2.4,
+          "sf_pct": 8.3,
+          "final_pct": 2.6,
           "winner_pct": 0.7
         },
         {
@@ -1590,7 +1590,7 @@
           "qf_pct": 5.8,
           "sf_pct": 1.0,
           "final_pct": 0.2,
-          "winner_pct": 0.1
+          "winner_pct": 0.0
         },
         {
           "team": "Switzerland",
@@ -1609,9 +1609,9 @@
           "r32_pct": 100.0,
           "r16_pct": 70.2,
           "qf_pct": 33.2,
-          "sf_pct": 14.7,
-          "final_pct": 6.2,
-          "winner_pct": 2.4
+          "sf_pct": 14.8,
+          "final_pct": 6.1,
+          "winner_pct": 2.8
         },
         {
           "team": "Qatar",
@@ -2480,8 +2480,8 @@
           "r16_pct": 72.2,
           "qf_pct": 55.5,
           "sf_pct": 34.8,
-          "final_pct": 21.8,
-          "winner_pct": 12.2
+          "final_pct": 21.9,
+          "winner_pct": 12.3
         },
         {
           "team": "Morocco",
@@ -2500,9 +2500,9 @@
           "r32_pct": 100.0,
           "r16_pct": 47.8,
           "qf_pct": 28.8,
-          "sf_pct": 13.2,
+          "sf_pct": 13.3,
           "final_pct": 6.1,
-          "winner_pct": 2.5
+          "winner_pct": 2.8
         },
         {
           "team": "Haiti",
@@ -3326,8 +3326,8 @@
           "r32_pct": 100.0,
           "r16_pct": 27.6,
           "qf_pct": 8.4,
-          "sf_pct": 3.1,
-          "final_pct": 1.0,
+          "sf_pct": 3.0,
+          "final_pct": 0.9,
           "winner_pct": 0.3
         },
         {
@@ -4132,8 +4132,8 @@
           "r32_pct": 100.0,
           "r16_pct": 72.4,
           "qf_pct": 37.3,
-          "sf_pct": 21.8,
-          "final_pct": 11.3,
+          "sf_pct": 21.7,
+          "final_pct": 11.0,
           "winner_pct": 5.1
         },
         {
@@ -4175,7 +4175,7 @@
           "r16_pct": 43.9,
           "qf_pct": 17.8,
           "sf_pct": 7.4,
-          "final_pct": 2.9,
+          "final_pct": 3.0,
           "winner_pct": 1.2
         },
         {
@@ -4980,8 +4980,8 @@
           "r16_pct": 52.2,
           "qf_pct": 34.9,
           "sf_pct": 16.9,
-          "final_pct": 8.1,
-          "winner_pct": 3.5
+          "final_pct": 7.8,
+          "winner_pct": 3.4
         },
         {
           "team": "Japan",
@@ -5002,7 +5002,7 @@
           "qf_pct": 14.9,
           "sf_pct": 5.9,
           "final_pct": 2.3,
-          "winner_pct": 0.7
+          "winner_pct": 0.9
         },
         {
           "team": "Sweden",
@@ -5022,8 +5022,8 @@
           "r16_pct": 25.8,
           "qf_pct": 9.3,
           "sf_pct": 3.4,
-          "final_pct": 1.1,
-          "winner_pct": 0.3
+          "final_pct": 1.3,
+          "winner_pct": 0.5
         },
         {
           "team": "Tunisia",
@@ -5891,8 +5891,8 @@
           "r16_pct": 70.3,
           "qf_pct": 47.4,
           "sf_pct": 21.6,
-          "final_pct": 11.2,
-          "winner_pct": 5.5
+          "final_pct": 11.3,
+          "winner_pct": 5.8
         },
         {
           "team": "Egypt",
@@ -5912,8 +5912,8 @@
           "r16_pct": 50.4,
           "qf_pct": 14.4,
           "sf_pct": 6.1,
-          "final_pct": 1.9,
-          "winner_pct": 0.6
+          "final_pct": 1.8,
+          "winner_pct": 0.5
         },
         {
           "team": "Iran",
@@ -6737,8 +6737,8 @@
           "r16_pct": 80.3,
           "qf_pct": 52.7,
           "sf_pct": 37.8,
-          "final_pct": 23.6,
-          "winner_pct": 14.5
+          "final_pct": 23.7,
+          "winner_pct": 14.8
         },
         {
           "team": "Cape Verde",
@@ -7532,9 +7532,9 @@
           "r32_pct": 100.0,
           "r16_pct": 74.2,
           "qf_pct": 45.0,
-          "sf_pct": 28.6,
-          "final_pct": 15.7,
-          "winner_pct": 8.2
+          "sf_pct": 28.7,
+          "final_pct": 15.6,
+          "winner_pct": 8.5
         },
         {
           "team": "Norway",
@@ -7554,7 +7554,7 @@
           "r16_pct": 57.0,
           "qf_pct": 17.7,
           "sf_pct": 6.7,
-          "final_pct": 2.2,
+          "final_pct": 2.3,
           "winner_pct": 0.7
         },
         {
@@ -7576,7 +7576,7 @@
           "qf_pct": 12.3,
           "sf_pct": 3.7,
           "final_pct": 1.3,
-          "winner_pct": 0.4
+          "winner_pct": 0.5
         },
         {
           "team": "Iraq",
@@ -8434,8 +8434,8 @@
           "r16_pct": 86.7,
           "qf_pct": 66.5,
           "sf_pct": 45.1,
-          "final_pct": 26.3,
-          "winner_pct": 15.5
+          "final_pct": 26.2,
+          "winner_pct": 14.9
         },
         {
           "team": "Algeria",
@@ -8456,7 +8456,7 @@
           "qf_pct": 11.4,
           "sf_pct": 3.1,
           "final_pct": 0.8,
-          "winner_pct": 0.1
+          "winner_pct": 0.2
         },
         {
           "team": "Austria",
@@ -9341,7 +9341,7 @@
           "qf_pct": 30.1,
           "sf_pct": 18.6,
           "final_pct": 10.2,
-          "winner_pct": 5.4
+          "winner_pct": 5.2
         },
         {
           "team": "DR Congo",
@@ -9361,8 +9361,8 @@
           "r16_pct": 21.4,
           "qf_pct": 7.0,
           "sf_pct": 1.9,
-          "final_pct": 0.5,
-          "winner_pct": 0.1
+          "final_pct": 0.6,
+          "winner_pct": 0.2
         },
         {
           "team": "Colombia",
@@ -9537,7 +9537,7 @@
           "home_win_pct": 7.3,
           "draw_pct": 17.6,
           "away_win_pct": 75.1,
-          "lambda_home": 0.481,
+          "lambda_home": 0.48,
           "lambda_away": 2.082,
           "score_tiles": [
             {
@@ -10166,8 +10166,8 @@
           "r16_pct": 78.6,
           "qf_pct": 50.3,
           "sf_pct": 29.3,
-          "final_pct": 17.2,
-          "winner_pct": 9.4
+          "final_pct": 17.4,
+          "winner_pct": 8.9
         },
         {
           "team": "Croatia",
@@ -10188,7 +10188,7 @@
           "qf_pct": 10.7,
           "sf_pct": 5.2,
           "final_pct": 2.0,
-          "winner_pct": 0.7
+          "winner_pct": 0.6
         },
         {
           "team": "Ghana",
